@@ -51,90 +51,90 @@ Sorted by **Company Size (Revenue / Valuation)** descending:
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by **GitHub Stars** descending:
+Sorted by **GitHub_Stars** descending:
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Workflow automation platform for automating quarterly R&D time-allocation survey reminders to engineers and onboarding WOTC screening workflows.
 
-- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Airtable alternative ideal for tracking R&D project cohorts, WOTC hire eligibility pipelines, and audit substantiation tables.
 
-- **[Plane](https://github.com/makeplane/plane)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
+- **[Plane](https://github.com/makeplane/plane)** [![GitHub_Stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
   Modern open-source issue and project tracking platform used to tag technical uncertainties, R&D epics, and engineering sprints for contemporaneous audit trails.
 
-- **[Odoo (Accounting, Payroll & Project Timesheets)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (Accounting, Payroll & Project Timesheets)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP connecting employee salaries, R&D project timesheets, vendor/contractor bills, and analytical accounting ledgers.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Open-source business intelligence platform used to build dashboards correlating payroll wages, Git/Jira activity, and qualifying R&D spend ratios.
 
-- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Self-hosted open-source document management system with OCR for archiving technical design docs, contractor invoices, payroll registers, and audit defense binders.
 
-- **[Outline](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+- **[Outline](https://github.com/outline/outline)** [![GitHub_Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
   Team knowledge base for maintaining contemporaneous R&D project wikis, hypothesis logs, and experimentation notes required for tax audit substantiation.
 
-- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub_Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
   Local-first open-source personal and small-business finance tool useful for categorizing R&D supply expenses, contractor payouts, and project budgets.
 
-- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   Self-hosted financial manager supporting double-entry bookkeeping, tagged expense rules, and cost-center reporting for R&D spend tracking.
 
-- **[Airbyte](https://github.com/airbytehq/airbyte)** [![GitHub stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
+- **[Airbyte](https://github.com/airbytehq/airbyte)** [![GitHub_Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
   Open-source data integration platform for syncing engineering telemetry (GitHub, GitLab, Jira) alongside payroll and accounting tables into a unified audit warehouse.
 
-- **[DocuSeal](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[DocuSeal](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   Open-source document signing and fillable PDF platform for capturing employee/contractor attestations, WOTC screening forms (Form 8850), and R&D interview sign-offs.
 
-- **[OpenProject](https://github.com/opf/openproject)** [![GitHub stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
+- **[OpenProject](https://github.com/opf/openproject)** [![GitHub_Stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
   Enterprise open-source project management suite uniting R&D work packages, technical specifications, time logs, and project cost budgets.
 
-- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub_Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
   Open-source survey and structured intake platform adaptable for quarterly R&D engineering time-allocation questionnaires and new-hire WOTC screening forms.
 
-- **[Grist](https://github.com/gristlabs/grist-core)** [![GitHub stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+- **[Grist](https://github.com/gristlabs/grist-core)** [![GitHub_Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
   Modern relational spreadsheet with Python formulas ideal for modeling multi-year QRE base periods and credit calculations.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, open-source accounting platform supporting tagged expense categories, vendor/contractor tracking, and financial reporting for R&D supply and cloud costs.
 
-- **[pypdf](https://github.com/py-pdf/pypdf)** [![GitHub stars](https://img.shields.io/github/stars/py-pdf/pypdf?style=social&color=white)](https://github.com/py-pdf/pypdf/stargazers)  
+- **[pypdf](https://github.com/py-pdf/pypdf)** [![GitHub_Stars](https://img.shields.io/github/stars/py-pdf/pypdf?style=social&color=white)](https://github.com/py-pdf/pypdf/stargazers)  
   Foundational open-source Python library for programmatically populating official AcroForm tax credit schedules (such as IRS Form 6765, Form 8850, and Form 5884).
 
-- **[WeasyPrint](https://github.com/Kozea/WeasyPrint)** [![GitHub stars](https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white)](https://github.com/Kozea/WeasyPrint/stargazers)  
+- **[WeasyPrint](https://github.com/Kozea/WeasyPrint)** [![GitHub_Stars](https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white)](https://github.com/Kozea/WeasyPrint/stargazers)  
   Open-source HTML/CSS-to-PDF rendering engine widely used to compile clean, structured R&D tax credit technical narratives and QRE calculation reports.
 
-- **[Frappe HR (ERPNext Payroll & Expense Management)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (ERPNext Payroll & Expense Management)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Comprehensive open-source HR and payroll platform storing employee W-2/gross wages, departmental cost centers, and contractor expenses required for QRE calculations.
 
-- **[Solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
+- **[Solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub_Stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
   Modern open-source time tracker built with Laravel and Vue/TypeScript for allocating engineering hours across qualifying R&D projects and cost centers.
 
-- **[Beancount](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+- **[Beancount](https://github.com/beancount/beancount)** [![GitHub_Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
   Programmatic plain-text double-entry accounting system ideal for tagging qualifying R&D expenses and scripting deterministic tax credit allocation schedules.
 
-- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Leading open-source web-based time-tracking platform enabling R&D engineers and researchers to log project-specific hours with audit-ready tags and REST APIs.
 
-- **[Wakapi (WakaTime Compatible Server)](https://github.com/muety/wakapi)** [![GitHub stars](https://img.shields.io/github/stars/muety/wakapi?style=social&color=white)](https://github.com/muety/wakapi/stargazers)  
+- **[Wakapi (WakaTime Compatible Server)](https://github.com/muety/wakapi)** [![GitHub_Stars](https://img.shields.io/github/stars/muety/wakapi?style=social&color=white)](https://github.com/muety/wakapi/stargazers)  
   Self-hosted open-source coding activity tracker that automatically logs developer hours across repositories, branches, and languages for R&D time substantiation.
 
-- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
   Modern open-source double-entry accounting system offering granular ledger accounts to isolate qualifying R&D wages, cloud compute, and supply expenses.
 
-- **[Hercules (Git Repository Analytics)](https://github.com/src-d/hercules)** [![GitHub stars](https://img.shields.io/github/stars/src-d/hercules?style=social&color=white)](https://github.com/src-d/hercules/stargazers)  
+- **[Hercules (Git Repository Analytics)](https://github.com/src-d/hercules)** [![GitHub_Stars](https://img.shields.io/github/stars/src-d/hercules?style=social&color=white)](https://github.com/src-d/hercules/stargazers)  
   Open-source Git history analysis engine extracting per-author commit activity, code churn, and repository timelines to substantiate R&D engineering efforts.
 
-- **[Docassemble](https://github.com/jhpyle/docassemble)** [![GitHub stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
+- **[Docassemble](https://github.com/jhpyle/docassemble)** [![GitHub_Stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
   Guided, logic-driven interview platform that generates standardized R&D technical narratives and eligibility questionnaires.
 
-- **[Tax-Calculator (PSLmodels)](https://github.com/PSLmodels/Tax-Calculator)** [![GitHub stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers)  
+- **[Tax-Calculator (PSLmodels)](https://github.com/PSLmodels/Tax-Calculator)** [![GitHub_Stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers)  
   Open-source US federal tax microsimulation model maintained by the Policy Simulation Library for analyzing corporate/individual tax liabilities and credit offsets.
 
-- **[OpenFisca](https://github.com/openfisca/openfisca-core)** [![GitHub stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
+- **[OpenFisca](https://github.com/openfisca/openfisca-core)** [![GitHub_Stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
   Open-source legislation-as-code engine enabling developers and economists to model national tax credits, R&D incentives, and statutory thresholds programmatically.
 
-- **[PolicyEngine (PolicyEngine Core)](https://github.com/PolicyEngine/policyengine-core)** [![GitHub stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-core?style=social&color=white)](https://github.com/PolicyEngine/policyengine-core/stargazers)  
+- **[PolicyEngine (PolicyEngine Core)](https://github.com/PolicyEngine/policyengine-core)** [![GitHub_Stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-core?style=social&color=white)](https://github.com/PolicyEngine/policyengine-core/stargazers)  
   Open-source tax and benefit microsimulation framework modeling statutory tax rules and credits in Python for transparent tax calculation and policy analysis.
 
 **Frameworks for building custom systems**: Combine **Frappe HR** or **Odoo** (payroll wages & contractor ledgers), **Kimai + GitHub/Plane** (contemporaneous R&D time & technical substantiation), **Grist + pypdf** (QRE calculation modeling & tax form population), and **Paperless-ngx + WeasyPrint** (audit defense binder generation) for a complete open-source Tax Credit & Incentive Management stack.
